@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background-image: url(img/bg.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 0;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #31509e;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 40rem;
+  gap: 1rem;
+}
+
+.budgets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: auto;
+}
+
+.budget-card {
+  background-color: #0f379ba8;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  color: white;
+  cursor: pointer;
+}
+
+.budget-name {
+  font-size: 1.25rem;
+}
+
+.budget-amount {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.add-budget-btn {
+  background-color: transparent;
+  border: 2px dashed #d9d9d9;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  height: 6rem;
+  font-size: 2.5rem;
+  color: #d9d9d9;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .budgets {
+    padding: 1rem;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
