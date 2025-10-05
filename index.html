@@ -10,6 +10,12 @@
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <!-- <script src="https://unpkg.com/@phosphor-icons/web"></script> -->
   </head>
 
   <body>
@@ -18,7 +24,7 @@
       <h1>BudgetKu.</h1>
     </header>
 
-    <main class="container budgets">
+    <main class="container budgets hidden">
       <div class="budget-card">
         <h2 class="budget-name">Food & Drink</h2>
         <p class="budget-amount">Rp 500.000</p>
@@ -32,8 +38,71 @@
       </div>
 
       <button class="add-budget-btn">+</button>
+    </main>
 
+    <!-- Project details -->
+
+    <main id="budget-details" class="container">
+      <button class="back-home">
+        <i class="ph ph-caret-left icon_back"></i>
+        Halaman Utama
+      </button>
+
+      <div class="budget-card">
+        <div>
+          <h2 class="budget-name">Food & Drink</h2>
+          <p class="budget-amount">Rp 500.000</p>
+          <p class="budget-total">Total Rp 1.000.000</p>
+        </div>
+
+        <div class="icon">
+          <i class="ph ph-pencil-line"></i>
+        </div>
+      </div>
+
+      <button class="add-spent-btn"><span>+</span>Tambah Pengeluaran</button>
+      <div class="sort-spent">
+        <i class="ph ph-arrows-down-up"></i>
+        <select name="" id="">
+          <option value="sort-date">Tanggal Terbaru</option>
+          <option value="sort-name">Nama</option>
+          <option value="sort-small">Terkecil</option>
+          <option value="sort-large">Terbesar</option>
+        </select>
+      </div>
       
+      <div class="spent">
+        <div class="spent-item">
+          <div class="spent-item-description">
+            <h4>Bakso</h4>
+            <p>2023-11-06</p>
+          </div>
+          <div class="spent-item-amount">
+            <p>Rp 12.000</p>
+          </div>
+        </div>
+
+        <div class="spent-item">
+          <div class="spent-item-description">
+            <h4>Bakso</h4>
+            <p>2023-11-06</p>
+          </div>
+          <div class="spent-item-amount">
+            <p>Rp 12.000</p>
+          </div>
+        </div>
+
+        <div class="spent-item">
+          <div class="spent-item-description">
+            <h4>Bakso</h4>
+            <p>2023-11-06</p>
+          </div>
+          <div class="spent-item-amount">
+            <p>Rp 12.000</p>
+          </div>
+        </div>
+        
+      </div>
 
     </main>
   </body>
