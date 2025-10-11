@@ -15,6 +15,12 @@
       type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
     />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+
     <!-- <script src="https://unpkg.com/@phosphor-icons/web"></script> -->
   </head>
 
@@ -70,7 +76,7 @@
           <option value="sort-large">Terbesar</option>
         </select>
       </div>
-      
+
       <div class="spent">
         <div class="spent-item">
           <div class="spent-item-description">
@@ -101,9 +107,90 @@
             <p>Rp 12.000</p>
           </div>
         </div>
+
+        <div class="spent-item">
+          <div class="spent-item-description">
+            <h4>Bakso</h4>
+            <p>2023-11-06</p>
+          </div>
+          <div class="spent-item-amount">
+            <p>Rp 12.000</p>
+          </div>
+        </div>
+
+        <div class="spent-item">
+          <div class="spent-item-description">
+            <h4>Bakso</h4>
+            <p>2023-11-06</p>
+          </div>
+          <div class="spent-item-amount">
+            <p>Rp 12.000</p>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="add-budget-form" class="modal hidden">
+      <div class="card">
+        <div class="modal-card-heading">
+          <h4>Tambah Budget</h4>
+          <i class="ph-fill ph-x-circle" id="btn-close"></i>
+        </div>
+
+        <div class="modal-card-form">
+          <form action="" >
+            <label for="name-budget">Nama Budget</label>
+            <input type="text">
+
+            <label for="amount-budget">Jumlah Budget</label>
+            <div class="input-money">
+              <span>Rp</span>
+              <input type="number">
+            </div>
+          </form>
+        </div>
+
+        <div class="save">
+          <button class="save-btn">Simpan</button>
+        </div>
         
       </div>
+    </div>
 
-    </main>
+    <div id="add-spent-form" class="modal hidden">
+      <div class="card">
+        <div class="modal-card-heading">
+          <h4>Tambah Pengeluaran</h4>
+          <i class="ph-fill ph-x-circle" id="btn-close"></i>
+        </div>
+
+        <div class="modal-card-form">
+          <form action="" >
+            <label for="name-spent">Nama Pengeluaran</label>
+            <input type="text">
+
+            <label for="amount-spent">Harga</label>
+            <div class="input-money">
+              <span>Rp</span>
+              <input type="number">
+            </div>
+
+            <label for="date-cost">Tanggal</label>
+            <div class="input-date">
+              <input type="date">
+              <span><i class="ph-duotone ph-calendar-blank"></i></span>
+            </div>
+
+          </form>
+        </div>
+
+        <div class="save">
+          <button class="save-btn">Simpan</button>
+        </div>
+        
+      </div>
+    </div>
   </body>
 </html>
