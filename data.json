@@ -1,0 +1,51 @@
+[
+  {
+    "budget_name": "Food & Drink",
+    "total": 1000000,
+    "spent": [
+      {
+        "spent_name": "Kopi Jago",
+        "date": "07-11-2025",
+        "amount": 12000
+      },
+      {
+        "spent_name": "Bubur Ayam",
+        "date": "07-11-2025",
+        "amount": 10000
+      }
+    ]
+  },
+
+  {
+    "budget_name": "Transport",
+    "total": 1500000,
+    "spent": [
+      {
+        "spent_name": "Gojek",
+        "date": "05-11-2025",
+        "amount": 9000
+      },
+      {
+        "spent_name": "LRT",
+        "date": "10-11-2025",
+        "amount": 250000
+      },
+      {
+        "spent_name": "Gojek",
+        "date": "05-11-2025",
+        "amount": 9000
+      },
+      {
+        "spent_name": "Transjakarta",
+        "date": "04-11-2025",
+        "amount": 50000
+      }
+    ]
+  },
+
+  {
+    "budget_name": "Saving",
+    "total": 5000000,
+    "spent": []
+  }
+]
