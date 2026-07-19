@@ -30,25 +30,13 @@
       <h1>BudgetKu.</h1>
     </header>
 
-    <main id="budgets" class="container budgets hidden">
-      <div class="budget-card">
-        <h2 class="budget-name">Food & Drink</h2>
-        <p class="budget-amount">Rp 500.000</p>
-        <p class="budget-total">Total Rp 1.000.000</p>
-      </div>
-
-      <div class="budget-card">
-        <h2 class="budget-name">Food & Drink</h2>
-        <p class="budget-amount">Rp 500.000</p>
-        <p class="budget-total">Total Rp 1.000.000</p>
-      </div>
-
-      <button class="add-budget-btn">+</button>
+    <main id="budgets" class="container budgets">
+      <!-- Kartu budget dirender secara dinamis oleh script.js -->
     </main>
 
     <!-- Project details -->
 
-    <main id="budget-details" class="container">
+    <main id="budget-details" class="container hidden">
       <button class="back-home" id="">
         <i class="ph ph-caret-left icon_back"></i>
         Halaman Utama
@@ -140,20 +128,22 @@
         </div>
 
         <div class="modal-card-form">
-          <form action="">
+          <form id="budget-form-form">
             <label for="name-budget">Nama Budget</label>
-            <input type="text" />
+            <input type="text" id="name-budget" required />
 
             <label for="amount-budget">Jumlah Budget</label>
             <div class="input-money">
               <span>Rp</span>
-              <input type="number" />
+              <input type="number" id="amount-budget" min="1" required />
             </div>
           </form>
         </div>
 
         <div class="save">
-          <button class="save-btn">Simpan</button>
+          <button class="save-btn" type="submit" form="budget-form-form">
+            Simpan
+          </button>
         </div>
       </div>
     </div>
@@ -167,26 +157,28 @@
         </div>
 
         <div class="modal-card-form">
-          <form action="">
+          <form id="spent-form-form">
             <label for="name-spent">Nama Pengeluaran</label>
-            <input type="text" />
+            <input type="text" id="name-spent" required />
 
             <label for="amount-spent">Harga</label>
             <div class="input-money">
               <span>Rp</span>
-              <input type="number" />
+              <input type="number" id="amount-spent" min="1" required />
             </div>
 
             <label for="date-cost">Tanggal</label>
             <div class="input-date">
-              <input type="date" />
+              <input type="date" id="date-cost" required />
               <span><i class="ph-duotone ph-calendar-blank"></i></span>
             </div>
           </form>
         </div>
 
         <div class="save">
-          <button class="save-btn">Simpan</button>
+          <button class="save-btn" type="submit" form="spent-form-form">
+            Simpan
+          </button>
         </div>
       </div>
     </div>
